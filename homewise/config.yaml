@@ -1,0 +1,16 @@
+# release.sh fills in the image and the cloud's address before you publish.
+name: Homewise
+version: 1.0.0
+slug: homewise
+description: Control this home from the Homewise app
+image: ghcr.io/i-ot/homewise-addon
+arch: [aarch64, amd64]
+# Lets the add-on reach the devices. run.py passes on only the few requests the app needs.
+homeassistant_api: true
+ingress: true
+panel_icon: mdi:home-heart
+boot: auto
+options:
+  cloud: https://api.i-ot.net
+schema:
+  cloud: url
