@@ -1,6 +1,6 @@
 # release.sh fills in the image and the cloud's address before you publish.
 name: Homewise
-version: 1.0.0
+version: 1.1.0
 slug: homewise
 description: Control this home from the Homewise app
 image: ghcr.io/i-ot/homewise-addon
