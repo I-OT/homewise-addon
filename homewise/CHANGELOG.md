@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.1
+
+- **Open Web UI** now shows each step for connecting your home, with buttons to copy the code and to open Homewise.
+
 ## 1.1.0
 
 - Tells Homewise which version you have, so that we can help you faster.
