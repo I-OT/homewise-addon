@@ -6,7 +6,7 @@ Connects this home to the Homewise app. Your own system, devices and automations
 
 1. Press **Start**, then **Open Web UI**. You see your box code. Copy it.
 2. Open your Homewise URL, `https://<your-url>.i-ot.net`, and sign in. No account yet, or you forgot your URL? Start at [app.i-ot.net](https://app.i-ot.net).
-3. Choose **I already use Home Assistant**, paste the code in **Box code**, and press **Connect my home**.
+3. Paste the code in **Box code**, and press **Connect my home**.
 4. After about 5 minutes, your devices appear in the app.
 
 If you got a private link from us, open that link instead in step 2.

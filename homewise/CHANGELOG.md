@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.2
+
+- The steps for connecting your home now match the setup page in Homewise.
+
 ## 1.1.1
 
 - **Open Web UI** now shows each step for connecting your home, with buttons to copy the code and to open Homewise.
