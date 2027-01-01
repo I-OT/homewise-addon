@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.3
+
+- The new name, HomeWise i-ot, with its new logo and colours. Nothing else changes: your home stays connected.
+
 ## 1.1.2
 
 - The steps for connecting your home now match the setup page in Homewise.
